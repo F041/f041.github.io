@@ -15,13 +15,14 @@
     border: 0;
     border-bottom: 1px dotted var(--epp-ink, #15171a);
     border-radius: 0;
-    /* la banda copre la metà inferiore delle lettere, lasciando libera la sottolineatura */
-    background: linear-gradient(
-      transparent 48%,
-      var(--epp-highlight, #f2d555) 48%,
-      var(--epp-highlight, #f2d555) 86%,
-      transparent 86%
-    );
+    /* pennarello: sottolineatura spessa agganciata alla linea di base (e non al box del
+       pulsante, che cambia con font e browser), disegnata dietro le lettere */
+    background: none;
+    text-decoration: underline;
+    text-decoration-color: var(--epp-highlight, #f2d555);
+    text-decoration-thickness: 0.5em;
+    text-underline-offset: -0.32em;
+    text-decoration-skip-ink: none;
     color: inherit;
     font: inherit;
     cursor: pointer;
