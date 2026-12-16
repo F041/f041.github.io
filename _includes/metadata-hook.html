@@ -15,7 +15,13 @@
     border: 0;
     border-bottom: 1px dotted var(--epp-ink, #15171a);
     border-radius: 0;
-    background: linear-gradient(transparent 62%, var(--epp-highlight, #f2d555) 62%);
+    /* la banda copre la metà inferiore delle lettere, lasciando libera la sottolineatura */
+    background: linear-gradient(
+      transparent 48%,
+      var(--epp-highlight, #f2d555) 48%,
+      var(--epp-highlight, #f2d555) 86%,
+      transparent 86%
+    );
     color: inherit;
     font: inherit;
     cursor: pointer;
